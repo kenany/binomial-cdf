@@ -4,26 +4,26 @@ Binomial cumulative distribution function.
 
 ## Example
 
-``` javascript
-var cdf = require('binomial-cdf');
+```javascript
+import { cdf } from 'binomial-cdf';
 
 cdf(52, 100, 0.5);
-// => 0.69
+// => 0.691350293205374
 ```
 
 ## Installation
 
-``` bash
+```bash
 $ npm install binomial-cdf
 ```
 
 ## API
 
-``` javascript
-var cdf = require('binomial-cdf');
+```javascript
+import { cdf } from 'binomial-cdf';
 ```
 
-### `cdf(k, n, p)`
+### `cdf(k: number, n: number, p: number)`
 
 Returns the probability of having **at most** _Number_ `k` successes in _Number_
 `n` trials, given that the probability of a success is _Number_ `p`.
